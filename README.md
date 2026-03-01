@@ -1,2 +1,0 @@
-# jewels
-varietyjewels2026
